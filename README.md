@@ -1,4 +1,6 @@
 # NOTICE - branch2 change C
+# NOTICE - branch1 change 3
+
 
 This project is no longer actively maintained, it should still work for the foreseeable future
 
